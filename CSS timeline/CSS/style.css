@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: rgb(68, 68, 68);
+}
+
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.card-title , .card-body {
+  border: 1px solid black;
+  color: rgb(12, 6, 6);
+  width: 460px;
+  height: auto;
+  align-content: center;
+  padding: 10px;
+  padding: 10px;
+  background-color: white;
+}
+
+.card-title {
+  background-color: rgb(218, 80, 124);
+  height: 40px;
+  color: black;
+  padding-left: 20px;
+}
+
+
+.card-1 {
+  position: fixed;
+  right: 25%;
+}
+
+
+.card-2 {
+  position: fixed;
+  left: 25%;
+  bottom: 65%;
+}
+
+.card-3 {
+  position: fixed;
+  right: 25%;
+  bottom: 44%;
+
+}
+
+.card-4 {
+  position: fixed;
+  left: 25%;
+  bottom: 25%;
+
+}
+
+.time-line {
+  position: absolute;
+  left: 50%;
+  top: 5%;
+  width: 30px;
+  height: 80%;
+  border-radius: 15px;
+  background: #87c7e0;
+  transform: translate(-50%);
+}
+
+.number {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  padding-top: 90%;
+  background: #87c7e0;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  color: white;
+  border: 6px solid white;
+  font-weight: bold;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.two   { top: 300px; }
+.three { top: 580px; }
+.four  { bottom: 120px; }
+
+

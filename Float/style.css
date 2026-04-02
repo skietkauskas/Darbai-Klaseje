@@ -1,0 +1,18 @@
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.container {
+    border: 4px solid rgb(204, 204, 204);
+}
+
+.box {
+    background-color: rgb(51, 51, 51);
+    color: rgb(241, 241, 241);
+    border: 15px solid rgb(204, 204, 204);
+    width: 33%;
+    float: left;
+    padding: 3%;
+}
